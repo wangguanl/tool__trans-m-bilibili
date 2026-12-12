@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "pull": "node ./src/pull.js",
     "build": "node ./src/index.js"
   },
   "dependencies": {
